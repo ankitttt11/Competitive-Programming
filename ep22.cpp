@@ -93,6 +93,59 @@ int main()
 
    //**vector of vector...
 
+   //no of rows dynamic rakhne ke liye
+   int N;
+   cin>>N;
+   vector<vector<int>>v;
+   for(int i=0;i<N;i++)
+   {
+    int n;
+    cin>>n;
+    vector<int>temp;
+    for(int j=0;j<n;j++)
+    {
+        int x;
+        cin>>x;
+        temp.push_back(x);
+    }
+    v.push_back(temp);
+   }
+
+   v[0].push_back(10);
+   v.push_back(vector<int>());
+
+   for(int i=0;i<v.size();i++)
+   {
+    printvec2(v[i]);
+   }
+   cout<<v[0][1]; //v[0] ek vector hai
+
+   /*input--
+   3
+   3
+   1 2 3
+   3
+   3 4 5
+   2
+   1 2
+
+   ouptut--
+   size:4
+   1 2 3 10
+   size:3
+   3 4 5 
+   size:2
+   1 2 
+   size:0
+
+   2
+
+   */
+
+
+
+
+
    
 
 
